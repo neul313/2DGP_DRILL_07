@@ -49,9 +49,16 @@ class Ball:
         elif self.size == 1:
             self.image = load_image('ball41x41.png')
 
-        self.x, self.y = random.randint(20,700), 599
+        self.x, self.y = random.randint(20,780), 599
         self.down = random.randint(5,20)
 
+    def update(self):
+        self.y -= self.down
+        if self.y < 0:
+            self.y = 0
+
+    def draw(self):
+        self.image.draw(self.x, self.y)
 
 def handle_events():
     global running
