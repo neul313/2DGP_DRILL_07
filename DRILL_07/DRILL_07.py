@@ -83,6 +83,9 @@ def reset_world():
     team = [Boy() for _ in range(11)]
     world +=team
 
+    BALL = [Ball() for _ in range(20)]
+    world += BALL
+
     zombie = Zombie()
     world.append(zombie)
     pass
