@@ -54,8 +54,8 @@ class Ball:
 
     def update(self):
         self.y -= self.down
-        if self.y < 0:
-            self.y = 0
+        if self.y < 50:
+            self.y = 50
 
     def draw(self):
         self.image.draw(self.x, self.y)
