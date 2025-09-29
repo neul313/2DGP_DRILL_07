@@ -14,17 +14,6 @@ class Grass:
     def update(self):
         pass
 
-
-def handle_events():
-    global running
-    events = get_events()
-    for event in events:
-        if event.type == SDL_QUIT:
-            running = False
-        elif event.type == SDL_KEYDOWN and event.key == SDLK_ESCAPE:
-            running = False
-
-
 class Boy:
     def __init__(self):
         self.image = load_image('run_animation.png')
@@ -50,6 +39,18 @@ class Zombie:
         self.image.clip_draw(self.frame * frame_width,0,frame_width,frame_height,
                              self.x,self.y, frame_width // 2 , frame_height // 2)
 
+
+class Ball:
+     pass
+
+def handle_events():
+    global running
+    events = get_events()
+    for event in events:
+        if event.type == SDL_QUIT:
+            running = False
+        elif event.type == SDL_KEYDOWN and event.key == SDLK_ESCAPE:
+            running = False
 
 def reset_world():
     global running
